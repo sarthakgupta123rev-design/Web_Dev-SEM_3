@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Student Monitoring System</h2>
+
+        <button id="login" onclick="login()">Login</button>
+        <button id="logout" onclick="logout()">Logout</button>
+        <button id="assignment" onclick="Assignment()">Assignment</button>
+        <button id="exitapp" onclick="exitapp()">Exit App</button>
+
+    <h2 id="message">Waiting for your action....</h2>
+
+    <script>
+        function login(){
+            document.getElementById("message").innerText = "loged in successfully.";
+        }
+        function logout(){
+            document.getElementById("message").innerText = "loged out successfully.";
+        }
+        function Assignment(){
+            document.getElementById("message").innerText = "Assignment submitted successfully.";
+        }
+        function exitapp(){
+            document.getElementById("message").innerText = "Exiting the application.....";
+        }
+    </script>
+</body>
+</html>
