@@ -1,0 +1,81 @@
+/* .header {
+    width: 100%;
+    padding: 20px 40px;
+    background-color: white;
+}
+.logo{
+    background-color: rgb(127, 230, 123);
+    
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 50px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+.buttons{
+    display: flex;
+    gap: 1px;
+    margin-left: auto;
+}
+ 
+.buttons button {
+    padding: 0.2px 0.2px 0.2px 0.2px;
+    cursor: pointer;
+    text-align: center;
+    background-color: rgb(195, 247, 247);
+    justify-content: center;
+    display: flex;
+} */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 5px 10px;
+    background-color: rgb(127, 230, 123);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 50px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.buttons {
+    display: flex;
+    gap: 2px;
+    margin-left: auto;
+}
+
+.buttons button {
+    padding: 15px 25px;
+    cursor: pointer;
+    text-align: center;
+    background-color: rgb(195, 247, 247);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.account_icon{
+    text-align: right;
+}
+.account_icon  fa-solid fa-circle-user{
+    font-size: 22px;
+}
