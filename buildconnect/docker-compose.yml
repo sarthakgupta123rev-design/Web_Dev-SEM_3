@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    ports: ["5000:5000"]
+    environment:
+      MONGO_URI: mongodb://mongo:27017/buildconnect
+      JWT_SECRET: local-demo-only-secret
+    depends_on: [mongo]
+  mongo:
+    image: mongo:7
+    volumes: [data:/data/db]
+volumes:
+  data:
